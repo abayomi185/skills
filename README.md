@@ -32,13 +32,13 @@ Other skills I use, installed straight from upstream:
 List the skills:
 
 ```sh
-npx skills add abayomi185/skills --list
+skills add abayomi185/skills --list
 ```
 
 Install one or more:
 
 ```sh
-npx skills add abayomi185/skills --skill uv-ruff
+skills add abayomi185/skills --skill uv-ruff
 ```
 
 Or copy a folder from `skills/` into `~/.claude/skills/` or `~/.agents/skills/`.
