@@ -13,6 +13,7 @@ My [Agent Skills](https://agentskills.io/specification). Each skill is a folder 
 | [paste-rs](skills/paste-rs/) | Clipboard skill: share text through a paste.rs link |
 | [reddit](skills/reddit/) | Read and summarize Reddit posts and comments, including share links and blocked threads |
 | [uv-ruff](skills/uv-ruff/) | Lint and format a Python project with ruff via uv |
+| [x](skills/x/) | Read and summarize X (formerly Twitter) posts, threads, profiles, X Articles and replies |
 
 ### Vendored
 
